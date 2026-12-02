@@ -1,3 +1,2 @@
 Superior heat insulation. Comprehensive protection for your vehicle.
 Premium [window film](https://hikoolvietnam.vn/) from Thailand—effectively reduces heat, blocks UV rays, and safeguards your well-being on every journey. Hi-Kool is a new generation of automotive window film, integrating smart technology to optimize heat rejection, block UV rays, and protect vehicle interiors. Combining superior thermal insulation performance with exceptional durability, Hi-Kool offers a comprehensive solution that keeps your vehicle cool, improves fuel efficiency, and elevates its overall style.
-<img width="1920" height="880" alt="Kham-pha-5" src="https://github.com/user-attachments/assets/32aff07a-096a-4c8e-8816-99b68b7045a0" />
